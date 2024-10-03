@@ -7,7 +7,6 @@
 
 2. Tạo nhánh mới từ master cho bài tập Todo, từ timesheet-tutorial cho bài tập Timesheet theo format: <your-name>/<tutorial-name> - đây sẽ là nhánh chính của bạn. Ví dụ:
 git checkout -b phuc.letrong/todo
-------
 git checkout -b phuc.letrong/timesheet
 
 3. Push nhánh chính của bạn lên remote repository. Ví dụ:
