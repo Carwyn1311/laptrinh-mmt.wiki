@@ -1,11 +1,11 @@
-* Note: Nếu dùng ssh báo lỗi: Unable to negotiate with 172.16.100.142 port 22: no matching host key type found. Their offer: ssh-rsa add thêm đoạn config sau vào file config:**
+Note: Nếu dùng ssh báo lỗi: Unable to negotiate with 172.16.100.142 port 22: no matching host key type found. Their offer: ssh-rsa add thêm đoạn config sau vào file config:
 ---------------------------
  Host ops.nccsoft.vn
      User git
      PubkeyAcceptedAlgorithms +ssh-rsa
      HostkeyAlgorithms +ssh-rsa
 ---------------------------
-* Tạo nhánh mới từ master cho bài tập Todo, từ timesheet-tutorial cho bài tập Timesheet theo format: <your-name>/<tutorial-name> - đây sẽ là nhánh chính của bạn. Ví dụ:
+Tạo nhánh mới từ master cho bài tập Todo, từ timesheet-tutorial cho bài tập Timesheet theo format: <your-name>/<tutorial-name> - đây sẽ là nhánh chính của bạn. Ví dụ:
 git checkout -b phuc.letrong/todo
 ------
 git checkout -b phuc.letrong/timesheet
